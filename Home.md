@@ -16,3 +16,6 @@ https://kubernetes.io/docs/tasks/tools/install-minikube/
 
 ##ReportPortal
 https://github.com/reportportal/agent-java-junit
+
+#drag and drop
+https://stackoverflow.com/questions/60637144/karate-ui-drag-and-drop/60800181#60800181
