@@ -24,3 +24,4 @@ https://stackoverflow.com/questions/60616495/how-do-i-use-javascript-executor-in
 
 https://stackoverflow.com/questions/61478511/karatedsl-ui-testing-friendly-locators-not-working/61478834#61478834
 
+
